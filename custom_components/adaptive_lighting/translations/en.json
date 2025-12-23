@@ -1,9 +1,9 @@
 {
-  "title": "Adaptive Lighting",
+  "title": "Adaptive Lighting (Custom)",
   "config": {
     "step": {
       "user": {
-        "title": "Choose a name for the Adaptive Lighting instance",
+        "title": "Choose a name for the Adaptive Lighting (Custom) instance",
         "description": "Every instance can contain multiple lights!",
         "data": {
           "name": "Name"
