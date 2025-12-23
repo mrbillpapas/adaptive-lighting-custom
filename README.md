@@ -1,18 +1,25 @@
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg?style=for-the-badge)](https://github.com/hacs/integration)
-![Version](https://img.shields.io/github/v/release/basnijholt/adaptive-lighting?style=for-the-badge)
+![Version](https://img.shields.io/github/v/release/mrbillpapas/adaptive-lighting-custom?style=for-the-badge)
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://github.com/hacs/integration)
+[![Community Forum](https://img.shields.io/badge/community-forum-brightgreen.svg?style=for-the-badge)](https://community.home-assistant.io/t/adaptive-lighting-an-advanced-custom-component-for-home-assistant/257392)
+![Downloads](https://img.shields.io/github/downloads/mrbillpapas/adaptive-lighting-custom/total?style=for-the-badge)
+[![BuyMeCoffee](https://img.shields.io/badge/buy%20me%20a%20coffee-donate-yellow.svg?style=for-the-badge)](https://www.buymeacoffee.com/basnijholt)
+[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [![All Contributors](https://img.shields.io/badge/all_contributors-129-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
-# 🌞 Adaptive Lighting: Enhance Your Home's Atmosphere with Smart, Sun-Synchronized Lighting 🌙
+# Adaptive Lighting (Custom)
 
-<img src="https://raw.githubusercontent.com/home-assistant/brands/master/custom_integrations/adaptive_lighting/icon@2x.png" alt="logo" width="256px" height="256px" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/basnijholt/adaptive-lighting/master/logo.png" height="150">
+</p>
 
-[Adaptive Lighting](https://github.com/basnijholt/adaptive-lighting) is a custom component for [Home Assistant](https://www.home-assistant.io/) that intelligently adjusts the brightness and color of your lights 💡 based on the sun's position, while still allowing for manual control.
+[Adaptive Lighting](https://github.com/mrbillpapas/adaptive-lighting-custom) is a custom component for [Home Assistant](https://www.home-assistant.io/) that intelligently adjusts the brightness and color of your lights 💡 based on the sun's position, while still allowing for manual control.
 
 Download and install directly through [HACS (Home Assistant Community Store)](https://hacs.xyz/):
 
-[![Open your Home Assistant instance and open the Adaptive Lighting integration inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=basnijholt&repository=adaptive-lighting&category=integration)
+[![Open your Home Assistant instance and open the Adaptive Lighting integration inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mrbillpapas&repository=adaptive-lighting-custom&category=integration)
 
 By automatically adapting the settings of your lights throughout the day, Adaptive Lighting helps maintain your natural circadian rhythm 😴, which can lead to improved sleep, mood, and overall well-being. Experience cooler color temperatures at noon, gradually transitioning to warmer colors at sunset and sunrise.
 
@@ -21,6 +28,15 @@ In addition to its regular mode, Adaptive Lighting also offers a "sleep mode" �
 > 🌈 Visualize Adaptive Lighting's settings with the [_🌞 Adaptive Lighting Simulator WebApp 🌛_](https://basnijholt.github.io/adaptive-lighting)
 
 https://github.com/basnijholt/adaptive-lighting/assets/6897215/68908f7d-fbf1-4991-98ce-3f2af6df996f
+
+The `adaptive_lighting` platform changes the settings of your lights throughout the day.
+It uses the calculated position of the sun to calculate the color temperature and brightness.
+It calculates the color temperature by calculating the percentage of the day causing a color temperature between `min_color_temp` and `max_color_temp`.
+These settings change throughout the day, e.g., only after sunset the light brightness will decrease.
+You most likely want to replace the [Flux](https://www.home-assistant.io/integrations/flux/) or [Circadian Lighting](https://github.com/claytonjn/hass-circadian_lighting) components with this one!
+
+Also, it can be configured to sleep mode, where the color temperature and brightness are set to specific values.
+In sleep mode, the lights will not change their settings.
 
 [[ToC](#books-table-of-contents)]
 
